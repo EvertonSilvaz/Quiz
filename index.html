@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz Interativo — Revisão Contínua</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div>
+        <h1 id="quiz-title">Quiz de Estudo</h1>
+        <p id="quiz-subtitle">Carregando questões...</p>
+      </div>
+      <div class="stats">
+        <span id="progress-text">0 / 0</span>
+        <span id="score-text" class="badge">Acertos: 0</span>
+      </div>
+    </header>
+
+    <div class="progress-bar-bg">
+      <div id="progress-bar" class="progress-bar-fill"></div>
+    </div>
+
+    <section id="quiz-card" class="card">
+      <div class="meta">
+        <span id="category-tag" class="tag">Geral</span>
+        <button id="shuffle-btn" class="btn-ghost" title="Embaralhar perguntas">Embaralhar</button>
+      </div>
+
+      <h2 id="question-text" class="question"></h2>
+      <pre id="code-block" class="code-block hidden"><code id="code-content"></code></pre>
+
+      <div id="options-container" class="options"></div>
+
+      <div id="feedback" class="feedback hidden"></div>
+
+      <footer class="actions">
+        <button id="prev-btn" class="btn-secondary" disabled>Anterior</button>
+        <button id="next-btn" class="btn-primary" disabled>Próxima</button>
+      </footer>
+    </section>
+
+    <section id="result-card" class="card hidden">
+      <h2>Revisão Concluída!</h2>
+      <p id="final-score"></p>
+      <button id="restart-btn" class="btn-primary">Refazer Quiz</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

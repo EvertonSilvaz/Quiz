@@ -1,0 +1,32 @@
+{
+  "titulo": "Banco de Questões — Revisão Contínua",
+  "descricao": "Adicione novas questões neste arquivo JSON e faça push no GitHub.",
+  "questoes": [
+    {
+      "categoria": "C# / Casting",
+      "pergunta": "O que acontece ao executar uma conversão explícita (casting) de double para int em C#?",
+      "codigo": "double valor = 9.87;\nint resultado = (int)valor;",
+      "alternativas": [
+        "O valor é arredondado para 10.",
+        "A parte decimal é truncada, resultando em 9.",
+        "Ocorre erro de compilação por perda de precisão.",
+        "É lançada uma InvalidCastException em tempo de execução."
+      ],
+      "correta": 1,
+      "explicacao": "O casting explícito (int) sobre um tipo de ponto flutuante descarta (trunca) as casas decimais sem arredondar."
+    },
+    {
+      "categoria": "Português / Pontuação",
+      "pergunta": "Assinale a alternativa em que a vírgula após o travessão duplo está empregada corretamente:",
+      "codigo": "",
+      "alternativas": [
+        "Quando o réu chegou — visivelmente nervoso — a audiência começou.",
+        "Quando o réu chegou — visivelmente nervoso —, a audiência começou.",
+        "Quando o réu chegou, — visivelmente nervoso — a audiência começou.",
+        "Quando o réu chegou — visivelmente nervoso, — a audiência começou."
+      ],
+      "correta": 1,
+      "explicacao": "A oração subordinada adverbial temporal deslocada ('Quando o réu chegou') exige vírgula obrigatória, que deve ser mantida logo após o fechamento do segundo travessão."
+    }
+  ]
+}
